@@ -1,0 +1,29 @@
+{
+  "editor.inlineSuggest.enabled": true,
+  "editor.quickSuggestions": { "other": true, "comments": false, "strings": true },
+  "editor.quickSuggestionsDelay": 50,
+  "editor.suggestOnTriggerCharacters": true,
+  "editor.tabCompletion": "on",
+  "editor.acceptSuggestionOnEnter": "on",
+  "editor.acceptSuggestionOnCommitCharacter": true,
+  "editor.suggestSelection": "recentlyUsedByPrefix",
+  "editor.snippetSuggestions": "top",
+  "editor.suggest.showSnippets": true,
+  "editor.suggest.showWords": true,
+  "editor.suggest.showFunctions": true,
+  "github.copilot.enable": true,
+  "github.copilot.inlineSuggest.enable": true,
+  "emmet.includeLanguages": {
+    "javascript": "javascriptreact",
+    "javascriptreact": "html",
+    "typescriptreact": "html"
+  },
+  "emmet.triggerExpansionOnTab": true,
+  "emmet.syntaxProfiles": {
+    "javascript": "jsx",
+    "javascriptreact": "jsx",
+    "typescriptreact": "jsx"
+  }
+}
+
+
